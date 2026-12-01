@@ -1,0 +1,17 @@
+.button{
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    border: none;
+    background-color: var(--accent-purple);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+}
+
+.button:active{
+    opacity: 0.85;
+}
